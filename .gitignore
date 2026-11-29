@@ -1,0 +1,7 @@
+# 수집·계산 데이터 (SEC zip 수 GB, 야후 시세 캐시) — 재배포하지 않는다. 공개 스냅샷은 docs/data/ 만
+/data/
+__pycache__/
+.pytest_cache/
+.env
+.publish_blocklist
+.playwright-mcp/
